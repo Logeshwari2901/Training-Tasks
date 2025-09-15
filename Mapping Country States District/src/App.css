@@ -1,0 +1,17 @@
+.empty-container{
+  display:flex;
+  flex-direction:column;
+  margin:20px auto;
+  padding:20px;
+  border-radius:8px;
+  width:250px;
+  gap:10px;
+  margin-left: 170%;
+  background-color: rgb(252, 146, 243);
+}
+.empty-container .label{
+  width:150px;
+  display: flex;
+  font-weight:bold;
+  text-align:left;
+}

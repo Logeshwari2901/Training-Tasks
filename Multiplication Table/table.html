@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>creating  Rows and Columns</title>
+    <link rel="stylesheet" href="styling.css">
+    <script src="creattable.js" defer></script>
+</head>
+<body>
+    
+    <label>Rows <input type="number" id="Rows" oninput="checkInput('Rows','rowsError')"><br>
+    <span id="rowsError" class="error" display="none"></span>
+  </label><br>
+  <label>Columns <input type="number" id="Columns" oninput="checkInput('Columns','columnError')"></label><br>
+  <span id="columnError" class="error" display="none"></span>
+  </label><br>
+
+  <button onclick="generateTable()">Generate Table</button><br><br>
+
+  <div id="tablecontainer"></div>
+
+</body>
+</html>

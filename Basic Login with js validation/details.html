@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="Registration-container">
+    <center>
+        <h1>Verify Details</h1>
+    </center>
+    <p><strong>Name:</strong> <span id="printName"></span></p>
+    <p><strong>Email:</strong> <span id="printEmail"></span></p>
+    <p><strong>Gender:</strong> <span id="printGender"></span></p>
+    <p><strong>Mobile:</strong> <span id="printMobile"></span></p>
+    <p><strong>Language:</strong> <span id="printLanguage"></span></p>
+    <p><strong>Graduated:</strong> <span id="printStudy"></span></p>
+    <p><strong>Marital Status:</strong> <span id="printStatus"></span></p>
+    <p><strong>Address:</strong> <span id="printAddress"></span></p>
+
+    <button onclick="goBack()" class="btn">Back</button>
+  </div>
+
+  <script>
+    document.getElementById("printName").textContent = localStorage.getItem("name");
+    document.getElementById("printEmail").textContent = localStorage.getItem("email");
+    document.getElementById("printGender").textContent = localStorage.getItem("gender");
+    document.getElementById("printMobile").textContent = localStorage.getItem("mobile");
+    document.getElementById("printLanguage").textContent = localStorage.getItem("language");
+    document.getElementById("printStudy").textContent = localStorage.getItem("study");
+    document.getElementById("printStatus").textContent = localStorage.getItem("status");
+    document.getElementById("printAddress").textContent = localStorage.getItem("address");
+
+    function goBack(){
+      window.location.href = "Form.html";
+    }
+  </script>
+</body>
+</html>

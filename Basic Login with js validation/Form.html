@@ -1,0 +1,80 @@
+                                                                                                                  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="validation.js"></script>
+</head>
+<body>
+    <form class="Registration-container" id="registrationForm">
+        
+    <center>
+        <h1>REGISTRATION FORM</h1>
+    </center>
+       <div class="registration-row">
+      <label for="name">Name</label><input type="text" id="name" name="name"/>
+      <span id="nameError" class="error"></span>
+    </div>
+     
+    <div class="registration-row">
+    <label for="email">Email</label><input type="email" id="email" name="email" />
+    <span id="emailError" class="error"></span>
+    </div>
+    
+     <div class="registration-row">
+    <label>Gender</label>
+        <div class="optipns">
+        <input type="radio" name="gender" value="Male" /> Male
+        <input type="radio" name="gender" value="Female" /> Female
+        </div>
+        <span id="genderError" class="error"></span>
+        </div>
+   
+    <div class="registration-row">
+    <label for="mobile">Mobile No </label><input type="tel" id="mobile" name="mobile" />
+    <span id="mobileError" class="error"></span>
+    </div>
+     
+    <div class="registration-row">
+    <label for="language">Language</label>
+        <select id="language" name="language">
+            <option value=""></option>
+            <option value="Tamil">Tamil</option>
+            <option value="English">English</option>
+            <option value="Hindi">Hindi</option>
+        </select>
+        <span id="languageError" class="error"></span>
+        </div>
+    <div class="registration-row">
+    <label>Are You Graduated</label>
+    <div class="options">
+        <input type="radio" name="study" value="Yes" /> Yes
+        <input type="radio" name="study" value="No" /> No
+        <span id="studyError" class="error"></span>
+    </div>
+    </div>
+    <div class="registration-row">
+    <label>Marital Status</label>
+    <div class="options">
+        <input type="radio" name="status" value="Yes" /> Yes
+        <input type="radio" name="status" value="No" /> No
+        </div>
+        <span id="statusError" class="error"></span>
+        </div>
+     <div class="registration-row">
+    <label for="address">Address</label>
+        <textarea id="address" name="address"></textarea>
+        <span id="addressError" class="error"></span>
+        </div>
+    
+    <div class="registration-button">
+    <button type="submit" class="btn">Register</button>
+    <button type="reset" class="btn">Reset</button>
+    </div>
+    
+</form>
+
+    </body>
+</html>

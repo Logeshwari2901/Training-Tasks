@@ -1,0 +1,57 @@
+.Registration-container{
+  display:flex;
+  flex-direction:column;
+  margin:20px auto;
+  background-color:#f9f9f9;
+  padding:20px;
+  border-radius:8px;
+  box-shadow:0 4px 6px rrgba(182, 180, 180, 0.1);
+  width:650px;
+  gap:15px;
+}
+.registration-row{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.registration-row label{
+  width:150px;
+  font-weight:bold;
+  text-align:left;
+}
+.registration-row input,
+.registration-row select,
+.registration-row textarea{
+  flex:1;
+  padding:5px;
+  font-size:14px;
+}
+.options{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+textarea{
+  resize:none;
+  height:60px;
+}
+.error{
+  color:red;
+  font-size:13px;
+}
+.registration-button{
+  display: flex;
+  justify-content:center;
+  gap:50px;
+}
+.btn{
+  width:120px;
+  height:45px;
+  font-size:18px;
+  border-radius:20px;
+  cursor:pointer;
+  justify-content: center;
+  background-color: blue;
+  color: white
+}
+
